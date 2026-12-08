@@ -1,18 +1,14 @@
-## Getting Started
+# java-poo
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Exercícios de orientação a objetos em Java, feitos no VS Code. Cada pasta de `src` é um exercício:
 
-## Folder Structure
+| Pasta | Exercício |
+| --- | --- |
+| `bank` | Conta bancária e caixa eletrônico |
+| `book` | Livros e busca de livro |
+| `cash` | Conversor de moeda |
+| `entities` e `application` | Produto em estoque |
+| `functionary` | Funcionário |
+| `poo` | Pessoa, produto e lista |
 
-The workspace contains two folders by default, where:
-
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+Para rodar, abra a pasta no VS Code com o Extension Pack for Java e execute o `main` do exercício.
